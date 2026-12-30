@@ -11,9 +11,9 @@ export default function Story({ id, background }) {
       <img
         src={dish.image}
         alt={dish.alt}
-        className={`shadow-2xl ${background === 'bg-white' ? 'shadow-black/30' : 'shadow-emerald-950/40'} aspect-square w-3xl shrink-0 rounded-full object-cover outline-2 outline-offset-2 outline-dashed`}
+        className={`shadow-2xl ${background === 'bg-white' ? 'shadow-black/30' : 'shadow-emerald-950/40'} aspect-square w-2xl shrink-0 rounded-full object-cover outline-2 outline-offset-2 outline-dashed`}
       />
-      <article className="flex flex-col gap-6 text-emerald-950">
+      <article className="flex flex-col gap-12 text-emerald-950">
         <h2 className="text-center text-6xl font-bold">{dish.name}</h2>
 
         <p className="text-justify font-serif text-2xl whitespace-pre-line">
@@ -24,7 +24,7 @@ export default function Story({ id, background }) {
           href={dish.recipe}
           className="self-center rounded-full bg-amber-500 p-3 shadow-md shadow-black/20"
         >
-          Link para a <strong>receita</strong>
+          Link para a <span className="font-bold">receita</span>
         </a>
       </article>
     </section>

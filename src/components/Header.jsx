@@ -1,5 +1,9 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faHouse, faUtensils, faIdCardClip } from '@fortawesome/free-solid-svg-icons'
+import {
+  faHouse,
+  faUtensils,
+  faIdCardClip,
+} from '@fortawesome/free-solid-svg-icons'
 
 import HeaderIcon from './HeaderIcon'
 
@@ -11,16 +15,16 @@ export default function Header() {
           <HeaderIcon className="w-14 overflow-visible text-emerald-100 transition-colors hover:text-white" />
         </a>
 
-        <div className='bg-emerald-100 h-9/10 w-0.5'></div>
+        <div className="h-6/10 w-0.5 bg-emerald-100"></div>
 
-        <nav className="flex text-4xl flex-row gap-14">
+        <nav className="flex flex-row gap-14 text-4xl">
           <a href="#hero">
             <FontAwesomeIcon icon={faHouse} className="text-emerald-100" />
           </a>
           <a href="#feijoada">
             <FontAwesomeIcon icon={faUtensils} className="text-emerald-100" />
           </a>
-          <a href="#signature">
+          <a href="#footer" className="">
             <FontAwesomeIcon icon={faIdCardClip} className="text-emerald-100" />
           </a>
         </nav>
