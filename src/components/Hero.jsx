@@ -16,7 +16,7 @@ export default function Hero({ background }) {
           Origens inspiradoras e extremamente deliciosas!
         </p>
         <a className="mt-5" href="#feijoada">
-          <span className="rounded-md bg-amber-600 p-1.5 font-semibold text-emerald-100 shadow-sm shadow-emerald-950/30">
+          <span className="rounded-md bg-amber-600 hover:bg-amber-700 active:bg-amber-500 transition p-2 font-semibold text-emerald-100 shadow-sm shadow-emerald-950/30">
             Conferir histórias
           </span>
         </a>

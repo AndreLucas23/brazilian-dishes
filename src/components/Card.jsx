@@ -6,7 +6,7 @@ export default function Card({ id }) {
   return (
     <a
       href={`#${id}`}
-      className="relative aspect-3/4 cursor-pointer overflow-hidden rounded-4xl border-2 border-emerald-700 shadow-xl shadow-emerald-950/40 transition duration-150 hover:scale-105"
+      className="relative aspect-3/4 cursor-pointer overflow-hidden rounded-4xl border-2 border-emerald-700 shadow-xl shadow-emerald-950/40 transition duration-150 hover:scale-105 active:scale-95"
     >
       <img
         className="h-full w-full object-cover"

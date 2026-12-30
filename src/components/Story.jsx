@@ -22,7 +22,7 @@ export default function Story({ id, background }) {
 
         <a
           href={dish.recipe}
-          className="self-center rounded-full bg-amber-500 p-3 shadow-sm shadow-black/20"
+          className="self-center rounded-full bg-amber-500 hover:bg-amber-600 transition active:bg-amber-400 p-3 shadow-sm shadow-black/20"
         >
           Link para a <span className='font-bold'>receita</span>
         </a>

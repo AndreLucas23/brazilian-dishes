@@ -12,13 +12,13 @@ export default function Footer({ background }) {
       </p>
       <div className="flex gap-3 text-4xl">
         <a
-          className="flex"
+          className="flex hover:text-emerald-600 transition active:text-emerald-400"
           href="https://github.com/AndreLucas23"
         >
           <FontAwesomeIcon icon={faSquareGithub} />
         </a>
         <a
-          className="flex"
+          className="flex hover:text-emerald-600 transition active:text-emerald-400"
           href="https://www.linkedin.com/in/andrelucas-lima/"
         >
           <FontAwesomeIcon icon={faLinkedin} />
