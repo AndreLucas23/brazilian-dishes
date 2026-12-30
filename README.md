@@ -1,5 +1,7 @@
 > 🇧🇷 *Leia em [Português](README-pt.md).*
 
+**[View the live site](https://brazilian-dishes-page.vercel.app)**
+
 # Brazilian Dishes
 
 A simple single-page website about typical Brazilian food, built to practice front-end technologies.
