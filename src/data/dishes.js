@@ -1,7 +1,7 @@
-import feijoada from '../assets/feijoada.jpg'
-import cuscuz from '../assets/cuscuz.jpg'
-import brigadeiro from '../assets/brigadeiro.png'
-import acaraje from '../assets/acaraje.jpg'
+import feijoada from '../assets/feijoada.webp'
+import cuscuz from '../assets/cuscuz.webp'
+import brigadeiro from '../assets/brigadeiro.webp'
+import acaraje from '../assets/acaraje.webp'
 
 export const dishes = [
   {
