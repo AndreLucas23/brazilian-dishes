@@ -21,7 +21,7 @@ export const dishes = [
     alt: 'Prato com cuscuz',
     recipe:
       'https://www.tudogostoso.com.br/receita/60050-cuscuz-nordestino.html',
-    story: `Antes de dividir o prato com ovo e manteiga, o cuscuz atravessou o deserto. Costuma-se creditar a invenção aos berberes, povo nômade do Saara, que precisava de comida fácil de fazer e de carregar. Até o nome tem cheiro de cozinha: "k\'seksu", em berbere, imita o som do vapor na cuscuzeira.
+    story: `Antes de dividir o prato com ovo e manteiga, o cuscuz atravessou o deserto. Costuma-se creditar a invenção aos berberes, povo nômade do Saara, que precisava de comida fácil de fazer e de carregar. Até o nome tem cheiro de cozinha: "k'seksu", em berbere, imita o som do vapor na cuscuzeira.
       Do norte da África, a receita passou para a Península Ibérica e desembarcou por aqui com os portugueses e, mais tarde, com os africanos. Lá se usava principalmente o trigo. Aqui, o cuscuz conheceu o milho, e foi amor à primeira fornada de vapor.
       Cada canto do país deu seu palpite. No Nordeste, ele vai de charque e ovo até leite de coco, na versão doce. Em São Paulo, virou um bolo salgado e enfeitado, com sardinha, ervilha e tomate. Qual é o melhor? Melhor não perguntar com a família reunida.
       Em 2020, a Unesco declarou Patrimônio da Humanidade os saberes do cuscuz, a pedido de Marrocos, Argélia, Mauritânia e Tunísia. O nordestino, que já sabia disso desde o café da manhã, só pediu mais um pedaço.`,
