@@ -16,14 +16,14 @@ export default function Hero({ background }) {
           Origens inspiradoras e extremamente deliciosas!
         </p>
         <a className="mt-5" href="#feijoada">
-          <span className="rounded-md bg-amber-600 hover:bg-amber-700 active:bg-amber-500 transition p-2 font-semibold text-emerald-100 shadow-sm shadow-emerald-950/30">
+          <span className="rounded-md bg-amber-600 p-2 font-semibold text-emerald-100 shadow-sm shadow-emerald-950/30 transition hover:bg-amber-700 active:bg-amber-500">
             Conferir histórias
           </span>
         </a>
       </div>
       <div className="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-20 px-10">
         {dishes.map((dish) => (
-          <Card id={dish.id} />
+          <Card key={dish.id} id={dish.id} />
         ))}
       </div>
     </section>
