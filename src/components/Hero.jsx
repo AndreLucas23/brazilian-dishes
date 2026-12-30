@@ -9,10 +9,10 @@ export default function Hero({ background }) {
       className={`flex min-h-screen max-w-screen flex-col justify-center gap-14 ${background} px-6 pt-24 pb-10 md:p-6`}
     >
       <div className="mb-6 flex flex-col items-center gap-2.5 self-center rounded-sm bg-emerald-700 p-8 shadow-lg shadow-emerald-950/40">
-        <h1 className="text-4xl font-bold text-emerald-100 text-center">
+        <h1 className="text-center text-4xl font-bold text-emerald-100">
           Comidas típicas brasileiras
         </h1>
-        <p className="text-xl font-semibold text-emerald-100 text-center">
+        <p className="text-center text-xl font-semibold text-emerald-100">
           Origens inspiradoras e extremamente deliciosas!
         </p>
         <a className="mt-5" href="#feijoada">
