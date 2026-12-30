@@ -1,16 +1,28 @@
-# React + Vite
+> 🇧🇷 *Leia em [Português](README-pt.md).*
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Brazilian Dishes
 
-Currently, two official plugins are available:
+A simple single-page website about typical Brazilian food, built to practice front-end technologies.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The home section shows a card for each dish: feijoada, couscous, brigadeiro and acarajé. Clicking a card leads to a short, lighthearted text about the origin of that dish, along with a link to a recipe. The site content is in Portuguese.
 
-## React Compiler
+## Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
 
-## Expanding the ESLint configuration
+## Running locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+With Node.js installed, run:
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the address shown in the terminal, usually `http://localhost:5173`.
+
+## License
+
+Distributed under the [MIT License](LICENSE).
